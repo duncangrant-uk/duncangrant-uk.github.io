@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duncan Grant | Senior Sales Engineer</title>
+  <meta name="description" content="Duncan Grant is a Senior Sales Engineer with a background in software development. He builds tools that speed up data processing and demo preparation.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="terrain.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <img class="monogram" src="dg-logo-circle.png" width="56" height="56" alt="Duncan Grant">
+    <div class="utilities">
+      <span class="location">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+          <circle cx="12" cy="10" r="2.7"/>
+        </svg>
+        United Kingdom
+      </span>
+      <button id="theme" class="icon-button" type="button" aria-label="Switch to dark mode" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/>
+        </svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="intro">
+        <p class="role">Senior Sales Engineer</p>
+        <h1>Duncan Grant</h1>
+        <p>I work in technical pre-sales, helping customers see what software can do with their data.</p>
+        <p>My background is in software development. I’ve built tools that cut days from data processing and demo preparation while improving accuracy.</p>
+        <p>I enjoy figuring out what people need, writing the code and putting it to work.</p>
+        <div id="contact">
+          <a class="email" href="mailto:duncan@duncangrant.co.uk">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+            duncan@duncangrant.co.uk
+          </a>
+          <button type="button" id="copy" class="icon-button" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="8" width="12" height="13" rx="2"/>
+              <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/>
+            </svg>
+          </button>
+          <span id="feedback" role="status"></span>
+        </div>
+      </div>
+    </div>
+    <canvas id="terrain" aria-hidden="true" hidden></canvas>
+  </main>
+  <footer class="wrap">
+    <small>© <span id="year">2026</span> Duncan Grant</small>
+    <button type="button" id="shuffle" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3.7-1.6 5.2-3.6M14 9.6c1.5-2 3-3.6 5-3.6h2m-3-3 3 3-3 3"/>
+      </svg>
+      Shuffle terrain
+    </button>
+  </footer>
+</body>
+</html>
